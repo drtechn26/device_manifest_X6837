@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <!-- Remote akun GitHub pribadi drtechn26 -->
+    <remote name="mygh" fetch="https://github.com/drtechn26" />
+    <remote name="los" fetch="https://github.com/LineageOS" />
+
+    <!-- 4 Repo inti Infinix HOT 40 Pro (X6837) - GKI 5.10 prebuilt (branch staging / debugging) -->
+    <project path="device/infinix/X6837" name="device_infinix_X6837" remote="mygh" revision="lineageos-24.0-staging" />
+    <project path="vendor/infinix/X6837" name="vendor_infinix_X6837" remote="mygh" revision="lineageos-24.0-staging" />
+    <project path="device/infinix/X6837-kernel" name="device_infinix_X6837-kernel" remote="mygh" revision="lineageos-24.0-staging" />
+    <project path="vendor/mediatek/ims" name="android_vendor_mediatek_ims" remote="mygh" revision="lineageos-24.0-staging" />
+
+    <!-- Repo MediaTek LineageOS 24.0 yang tidak ada di snippets/lineage.xml bawaan -->
+    <!-- (hardware/lineage/compat, hardware/google/interfaces, dan hardware/google/pixel sudah ada di manifest utama LineageOS) -->
+    <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="los" revision="lineage-24.0" />
+    <project path="hardware/mediatek" name="android_hardware_mediatek" remote="los" revision="lineage-24.0" />
+</manifest>
